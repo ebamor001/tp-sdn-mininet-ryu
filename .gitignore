@@ -1,0 +1,9 @@
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+*.pcap
+__pycache__/
+*.pyc
+*Zone.Identifier
